@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Quant lakehouse">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#16243b"/></linearGradient>
+<clipPath id="c"><rect width="1280" height="320" rx="18"/></clipPath><pattern id="d" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.06"/></pattern></defs>
+<rect width="1280" height="320" rx="18" fill="url(#g)"/><rect width="1280" height="320" rx="18" fill="url(#d)"/>
+<rect x="56" y="58" width="6" height="96" rx="3" fill="#38bdf8"/>
+<g clip-path="url(#c)"><circle cx="1150" cy="70" r="140" fill="#38bdf8" fill-opacity="0.07"/><circle cx="1210" cy="250" r="90" fill="#38bdf8" fill-opacity="0.05"/></g>
+<text x="84" y="82" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#38bdf8">DATA ENGINEERING</text>
+<text x="84" y="134" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" fill="#f8fafc">Quant lakehouse</text>
+<text x="84" y="178" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" fill="#cbd5e1">Batch pipeline: OKX candles and FRED VIX into a daily BTC versus VIX table.</text>
+<rect x="84" y="240" width="153" height="34" rx="17" fill="#ffffff" fill-opacity="0.07" stroke="#38bdf8" stroke-opacity="0.55"/>
+<text x="102" y="262" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#e2e8f0">Airflow 2.8.1</text>
+<rect x="249" y="240" width="171" height="34" rx="17" fill="#ffffff" fill-opacity="0.07" stroke="#38bdf8" stroke-opacity="0.55"/>
+<text x="267" y="262" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#e2e8f0">Spark 3.5.1 SQL</text>
+<rect x="432" y="240" width="162" height="34" rx="17" fill="#ffffff" fill-opacity="0.07" stroke="#38bdf8" stroke-opacity="0.55"/>
+<text x="450" y="262" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#e2e8f0">MinIO over S3A</text>
+<rect x="606" y="240" width="126" height="34" rx="17" fill="#ffffff" fill-opacity="0.07" stroke="#38bdf8" stroke-opacity="0.55"/>
+<text x="624" y="262" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#e2e8f0">OKX + FRED</text>
+<rect x="744" y="240" width="162" height="34" rx="17" fill="#ffffff" fill-opacity="0.07" stroke="#38bdf8" stroke-opacity="0.55"/>
+<text x="762" y="262" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#e2e8f0">Docker Compose</text>
+</svg>
